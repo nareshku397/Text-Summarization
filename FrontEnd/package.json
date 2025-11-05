@@ -1,0 +1,19 @@
+{
+  "name": "vue-dark-summary-app",
+  "version": "1.0.0",
+  "description": "Vue 3 dark theme summary app with sidebar tabs for history",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 5000",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.2.0",
+    "axios": "^1.4.0",
+    "jspdf": "^2.5.1"
+  },
+  "devDependencies": {
+    "vite": "^4.0.0",
+    "@vitejs/plugin-vue": "^4.0.0"
+  }
+}

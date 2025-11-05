@@ -1,0 +1,17 @@
+version: "3.8"
+
+services:
+  summarizer:
+    build:
+      context: .     
+      dockerfile: Dockerfile
+    container_name: summarizer_service
+    ports:
+      - "8000:8000"
+    environment:
+      - HF_MODEL=facebook/bart-large-cnn
+      - MAX_BATCH=8
+      - MAX_WAIT_MS=100
+      - RATE_LIMIT_PER_MIN=60
+      - LOG_LEVEL=INFO
+    restart: unless-stopped
